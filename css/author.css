@@ -43,3 +43,11 @@ body[data-page-type="book"] .reader-text p {
     grid-template-columns:minmax(0,1fr);
   }
 }
+
+/* Float images within the text so paragraphs wrap beside and below them. */
+.author-reader{display:block!important;width:100%;}
+.author-flow{display:block;width:100%;min-width:0;}
+.author-image{float:left;width:clamp(180px,30vw,300px);max-width:42%;height:auto;margin:0 28px 22px 0;}
+.author-flow::after{content:"";display:table;clear:both;}
+.author-books,.author-cta{clear:both;}
+@media(max-width:620px){.author-image{width:clamp(130px,42vw,190px);max-width:45%;margin:0 16px 16px 0;}}
