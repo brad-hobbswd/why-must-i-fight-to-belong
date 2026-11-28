@@ -1,17 +1,7 @@
 .reader-main{min-height:70vh;padding:50px 22px 90px}.reader-content{max-width:var(--reading);margin:auto}.reader-title{padding-bottom:28px;margin-bottom:32px;border-bottom:1px solid var(--border)}.reader-title .reader-kicker{color:var(--gold);text-transform:uppercase;letter-spacing:.16em;font-size:.8rem}.reader-title h1{margin:.2em 0;color:var(--gold-light)}.reader-title .part-name{color:var(--muted)}.reader-text{font-family:Georgia,"Times New Roman",serif;font-size:1.13rem;line-height:1.95;color:#e7ded2}.reader-text p{margin-bottom:1.45em}.reader-controls{display:flex;justify-content:space-between;gap:14px;margin-top:48px;border-top:1px solid var(--border);padding-top:22px}.reader-controls a{border:1px solid var(--border);border-radius:9px;padding:12px 15px;max-width:48%}.reader-controls small{display:block;color:var(--muted)}.reader-progress{height:3px;background:var(--gold);position:fixed;top:74px;left:0;width:0;z-index:999}.loading{max-width:var(--reading);margin:50px auto;color:var(--gold-light)}body[data-page-type=chapter] .reader-text{font-size:1.18rem}body[data-page-type=dedication] .reader-text{font-style:italic;text-align:center}body[data-page-type=acknowledgements] .reader-content{max-width:900px}body[data-page-type=legal] .reader-text{font-family:Inter,sans-serif;font-size:.98rem}body[data-page-type=author],body[data-page-type=book]{max-width:none}@media(max-width:620px){.reader-controls{flex-direction:column}.reader-controls a{max-width:100%}}
 body[data-page-type="frontmatter"] .reader-content,body[data-page-type="dedication"] .reader-content{width:min(100%,850px);padding:clamp(25px,6vw,65px);background:linear-gradient(145deg,rgba(31,48,68,.82),rgba(9,18,30,.94));border:1px solid rgba(200,164,93,.35);box-shadow:var(--shadow);border-radius:16px}body[data-page-type="dedication"] .reader-text{text-align:center;font-style:italic}body[data-page-type="legal"] .reader-content{max-width:760px;padding:clamp(24px,5vw,55px);background:rgba(255,255,255,.035);border:1px solid var(--border);border-radius:12px}body[data-page-type="legal"] .reader-text{font-family:Inter,sans-serif;font-size:.98rem;line-height:1.8}body[data-page-type="acknowledgements"] .reader-content{max-width:900px}body[data-page-type="acknowledgements"] .reader-title{text-align:center}body[data-page-type="acknowledgements"] .reader-text{font-size:1.08rem}body[data-page-type="acknowledgements"] .reader-text p:last-child{text-align:center;font-style:italic;color:var(--gold-light)}
-/* Keep book and author text inside the reading area at every screen size. */
-.reader-content,
-.reader-text,
-.reader-text p,
-.reader-title,
-.reader-title h1,
-.reader-title .part-name {
-  max-width: 100%;
-  min-width: 0;
-  white-space: normal;
-  overflow-wrap: anywhere;
-  word-break: normal;
-}
-.reader-content { width: 100%; }
-.reader-text { hyphens: auto; }
+
+/* Natural word wrapping for the book and author reader pages. */
+.reader-content,.reader-text,.reader-text p,.reader-title,.reader-title h1,.reader-title .part-name{max-width:100%;min-width:0;white-space:normal;overflow-wrap:break-word;word-break:normal}
+.reader-content{width:100%}
+.reader-text{hyphens:none}
