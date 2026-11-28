@@ -4,3 +4,8 @@
 .author-reader,.author-reader>*,.author-reader .reader-text,.author-book-links,.author-book-links a{min-width:0;max-width:100%;overflow-wrap:anywhere;word-break:normal;white-space:normal}
 .author-book-links{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:520px){.author-book-links{grid-template-columns:minmax(0,1fr)}}
+
+/* Correct intrinsic grid sizing so biography text wraps within its column. */
+.author-reader{grid-template-columns:minmax(0,330px) minmax(0,1fr)}
+.author-reader>*,.author-reader article,.author-reader .reader-text{min-width:0;max-width:100%;overflow-wrap:anywhere;white-space:normal}
+@media(max-width:760px){.author-reader{grid-template-columns:minmax(0,1fr)}}
