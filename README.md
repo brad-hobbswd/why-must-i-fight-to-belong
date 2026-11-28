@@ -39,7 +39,7 @@ The site palette is based on the existing Brad Hobbs author-brand banner: deep n
 
 ## Images
 
-The homepage banner and author portrait are referenced from the existing author website. The final memoir cover image should be added to this repository and linked in the book page.
+The homepage uses the non-banner image from the author's About page (ChatGPT Image Aug 10, 2026, 07_50_41 AM). The About the Author page uses the same dedicated author portrait. The banner image is not used as the homepage hero image. The final memoir cover image should be added to this repository and linked in the book page.
 
 ## Deployment
 
