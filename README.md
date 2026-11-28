@@ -1,63 +1,90 @@
-# Why Must I Fight to Belong?
+<div align="center">
 
-A memoir website for **Why Must I Fight to Belong?** by Bradley Hobbs.
+# WHY MUST I FIGHT TO BELONG?
 
-## Design direction
+### A memoir by Bradley Hobbs
 
-The site palette is based on the book's banner artwork: deep navy, gold, ivory, and warm cream. The website uses a responsive layout, shared navigation, accessible controls, and page-specific styles while maintaining a consistent visual identity.
+*A story of faith, family, relationships, difficult conversations, and the search for belonging.*
 
-## Homepage
+[**Visit the Book Website**](https://brad-hobbswd.github.io/why-must-i-fight-to-belong/)
 
-The homepage (`index.html`) serves as the landing page, not as a table of contents.
+</div>
 
-- The banner artwork carries the book title and subtitle. These are not repeated below the banner.
-- A short introductory paragraph follows the banner.
-- The homepage provides **About the Book** and **Explore the Contents** navigation buttons.
-- Featured cards introduce selected themes and link to the Introduction and Chapter Five.
+---
 
-The full table of contents is maintained separately in `contents.html`.
+## About This Project
 
-## Page groups
+**Why Must I Fight to Belong?** is a personal memoir by Bradley Hobbs. The accompanying website provides readers with a place to explore the book, read its sections, learn about the author, and navigate the manuscript through a dedicated reading experience.
 
-- Homepage: `index.html`
-- Chapters: `chap1.html` through `chap17.html`, presented through the styled reader
-- Front matter: dedication, preface, introduction, conclusion
-- Contents: `contents.html`
-- About the Book: reader page `book.html`
-- About the Author: reader page `author.html`
-- Acknowledgements: reader page `acknowledgements.html`
-- Publication/copyright: reader page `publication.html`
+The website is designed to feel warm, thoughtful, and reflective, with a visual identity built around the book's banner artwork and a palette of deep navy, gold, ivory, and cream.
 
-## Stylesheets
+## Explore the Website
 
-`css/base.css` holds the shared design tokens, reset, navigation, footer, and accessibility rules. Page-type stylesheets are loaded separately:
+| Page | Description |
+|---|---|
+| **Home** | Landing page featuring the book banner, a brief introduction, featured themes, and links to begin exploring. |
+| **About the Book** | Background and information about the memoir. |
+| **Contents** | Dedicated table of contents for navigating the book. |
+| **Reader** | A focused reading experience for the preface, introduction, chapters, conclusion, and other book sections. |
+| **About the Author** | Information about Bradley Hobbs and his writing. |
+| **Acknowledgements** | Acknowledgements included with the book. |
+| **Publication** | Publication and copyright information. |
 
-- `css/index.css` — homepage layout, banner, introduction, action buttons, and featured cards
-- `css/reader.css` — reading layout and reader controls
-- `css/frontmatter.css` — dedication, preface, introduction, conclusion
-- `css/acknowledgements.css` — acknowledgements
-- `css/contents.css` — table of contents
-- `css/book.css` — book page
-- `css/author.css` — author page
-- `css/legal.css` — publication/copyright
-- `css/chapter.css` — chapter reading progress and chapter-specific presentation
+## The Homepage
 
-## JavaScript
+The homepage is intentionally designed as a landing page rather than a second table of contents.
 
-- `js/site.js` — responsive navigation and dynamic year
-- `js/index.js` — homepage initialization
-- `js/reader.js` — loads manuscript text, renders the selected page, and applies page-type styling/navigation
+The banner artwork presents the book's title and subtitle. Below the banner, readers find a brief introduction and two primary navigation links:
 
-## Images
+- **About the Book**
+- **Explore the Contents**
 
-- Homepage banner: `images/6472683E-1852-402D-B143-0A24D5F2DA06.png`
-- About the Book cover: `images/EEEAD64A-D70A-4F82-8959-C3CFECAB9456.png`
-- About the Author portrait remains sourced from the author's About page.
+Featured cards provide additional entry points into the memoir, including the Introduction and Chapter Five.
 
-## Deployment
+## Reading Experience
 
-Static GitHub Pages website. Publish from the `main` branch and repository root. The reader uses query links to display the original manuscript text files without altering their text.
+The website includes a reader interface that loads the selected manuscript section and presents the content using page-specific styling and navigation.
 
-## Author
+The manuscript is organized into:
 
-Bradley Hobbs
+- Front matter
+- Seventeen chapters
+- Conclusion
+- Acknowledgements
+- Author information
+- Publication information
+
+## Design & Technology
+
+The website is a responsive static site built for GitHub Pages.
+
+**Visual design**
+- Deep navy backgrounds with gold and warm ivory accents
+- Typography pairing featuring Cormorant Garamond and Inter
+- Responsive layouts for mobile, tablet, and desktop
+- Shared navigation and footer
+- Page-specific presentation while maintaining a consistent book identity
+
+**Project structure**
+- `index.html` — homepage
+- `contents.html` — book contents
+- `reader.html` — manuscript reader
+- `css/` — shared and page-specific stylesheets
+- `js/` — navigation, homepage behavior, and reader functionality
+- `images/` — banner, cover, and visual assets
+
+## Publishing
+
+The site is published through **GitHub Pages** from the repository's `main` branch and root directory.
+
+[Open the live website](https://brad-hobbswd.github.io/why-must-i-fight-to-belong/)
+
+---
+
+<div align="center">
+
+**Written by Bradley Hobbs**
+
+*Why Must I Fight to Belong?*
+
+</div>
