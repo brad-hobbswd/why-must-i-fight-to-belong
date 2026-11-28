@@ -5,3 +5,48 @@ body[data-page-type="frontmatter"] .reader-content,body[data-page-type="dedicati
 .reader-content,.reader-text,.reader-text p,.reader-title,.reader-title h1,.reader-title .part-name{max-width:100%;min-width:0;white-space:normal;overflow-wrap:break-word;word-break:normal}
 .reader-content{width:100%}
 .reader-text{hyphens:none}
+
+/* Reliable text wrapping for About the Author and About the Book reader pages */
+body[data-page-type="author"] .author-reader,
+body[data-page-type="author"] .author-reader article,
+body[data-page-type="author"] .author-reader .reader-text,
+body[data-page-type="author"] .author-reader .reader-text p,
+body[data-page-type="author"] .author-reader .reader-title,
+body[data-page-type="author"] .author-reader .reader-title h1,
+body[data-page-type="author"] .author-books,
+body[data-page-type="author"] .author-book-links,
+body[data-page-type="author"] .author-book-links a,
+body[data-page-type="book"] .book-reader,
+body[data-page-type="book"] .book-reader article,
+body[data-page-type="book"] .book-reader .reader-text,
+body[data-page-type="book"] .book-reader .reader-text p,
+body[data-page-type="book"] .book-reader .reader-title,
+body[data-page-type="book"] .book-reader .reader-title h1,
+body[data-page-type="author"] .reader-content,
+body[data-page-type="book"] .reader-content {
+  box-sizing:border-box;
+  min-width:0;
+  max-width:100%;
+  white-space:normal;
+  overflow-wrap:anywhere;
+  word-break:normal;
+}
+body[data-page-type="author"] .author-reader,
+body[data-page-type="book"] .book-reader {
+  grid-template-columns:minmax(0,330px) minmax(0,1fr);
+  width:100%;
+}
+body[data-page-type="author"] .reader-text,
+body[data-page-type="book"] .reader-text {
+  width:100%;
+}
+body[data-page-type="author"] .reader-text p,
+body[data-page-type="book"] .reader-text p {
+  margin-inline:0;
+}
+@media(max-width:620px){
+  body[data-page-type="author"] .author-reader,
+  body[data-page-type="book"] .book-reader {
+    grid-template-columns:minmax(0,1fr);
+  }
+}
