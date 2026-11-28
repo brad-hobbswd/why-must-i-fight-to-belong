@@ -43,3 +43,11 @@ body[data-page-type="book"] .reader-text p {
     grid-template-columns:minmax(0,1fr);
   }
 }
+
+/* Float the cover inside the description so the text wraps naturally. */
+.book-reader{display:block!important;width:100%;}
+.book-flow{display:block;width:100%;min-width:0;}
+.book-cover-wrap{float:left;width:clamp(180px,30vw,300px);max-width:42%;margin:0 28px 22px 0;overflow:visible;box-shadow:none;border-radius:0;}
+.book-cover-image{width:100%;height:auto;border-radius:5px;box-shadow:var(--shadow);}
+.book-flow::after{content:"";display:table;clear:both;}
+@media(max-width:620px){.book-cover-wrap{width:clamp(130px,42vw,190px);max-width:45%;margin:0 16px 16px 0;}}
