@@ -1,0 +1,1 @@
+document.addEventListener("DOMContentLoaded",()=>{document.querySelectorAll(".feature-card").forEach(card=>card.setAttribute("data-ready","true"));});
