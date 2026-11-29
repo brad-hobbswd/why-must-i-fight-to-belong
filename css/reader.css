@@ -52,5 +52,5 @@ body[data-page-type="book"] .reader-text p {
 }
 
 /* Introduction subtitle: the manuscript title directly beneath the section heading */
-body[data-page-type="intro"] .reader-text p:first-child{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(1.65rem,3.8vw,2.45rem);font-weight:700;line-height:1.18;color:var(--gold-light);text-align:center;margin:0 0 1.45em;}
-@media(max-width:620px){body[data-page-type="intro"] .reader-text p:first-child{font-size:clamp(1.5rem,7vw,2rem);}}
+body[data-page-type="intro"] .reader-text p:first-child,body[data-page-type="conclusion"] .reader-text p:first-child{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(1.65rem,3.8vw,2.45rem);font-weight:700;line-height:1.18;color:var(--gold-light);text-align:center;margin:0 0 1.45em;}
+@media(max-width:620px){body[data-page-type="intro"] .reader-text p:first-child,body[data-page-type="conclusion"] .reader-text p:first-child{font-size:clamp(1.5rem,7vw,2rem);}}
