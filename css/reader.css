@@ -54,3 +54,30 @@ body[data-page-type="book"] .reader-text p {
 /* Introduction subtitle: the manuscript title directly beneath the section heading */
 body[data-page-type="intro"] .reader-text p:first-child,body[data-page-type="conclusion"] .reader-text p:first-child{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(1.65rem,3.8vw,2.45rem);font-weight:700;line-height:1.18;color:var(--gold-light);text-align:center;margin:0 0 1.45em;}
 @media(max-width:620px){body[data-page-type="intro"] .reader-text p:first-child,body[data-page-type="conclusion"] .reader-text p:first-child{font-size:clamp(1.5rem,7vw,2rem);}}
+
+
+/* Consistent manuscript opening hierarchy and comfortable mobile reading, all sections */
+.reader-main{padding:clamp(26px,5vw,50px) 22px 90px}
+.chapter-heading{padding-bottom:20px;margin-bottom:28px}
+.chapter-heading .chapter-number{font-size:.78rem;letter-spacing:.18em}
+.chapter-heading .part-label{font-size:clamp(.9rem,2.5vw,1rem);line-height:1.45;margin:.7em 0 1em}
+.chapter-heading h1{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(2.35rem,6vw,3.6rem);line-height:1.05}
+.chapter-body p:first-child{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(1.45rem,3.5vw,2.05rem);line-height:1.22;color:var(--ivory);margin:0 0 1.35em}
+.chapter-body{font-size:clamp(1.04rem,1.6vw,1.18rem);line-height:1.82}
+.chapter-body p{margin-bottom:1.25em}
+body[data-page-type="intro"] .reader-title,body[data-page-type="conclusion"] .reader-title{padding-bottom:18px;margin-bottom:24px}
+body[data-page-type="intro"] .reader-text,body[data-page-type="conclusion"] .reader-text{font-size:clamp(1.04rem,1.6vw,1.18rem);line-height:1.82}
+body[data-page-type="intro"] .reader-text p,body[data-page-type="conclusion"] .reader-text p{margin-bottom:1.25em}
+@media(max-width:620px){
+ .reader-main{padding:24px 18px 82px}
+ .chapter-heading{padding-bottom:17px;margin-bottom:24px}
+ .chapter-heading .chapter-number{font-size:.74rem}
+ .chapter-heading .part-label{font-size:.9rem;margin:.65em 0 .85em}
+ .chapter-heading h1{font-size:clamp(2.05rem,9vw,2.65rem)}
+ .chapter-body{font-size:1.07rem;line-height:1.78}
+ .chapter-body p{margin-bottom:1.15em}
+ .chapter-body p:first-child{font-size:clamp(1.38rem,6.4vw,1.75rem);line-height:1.24;margin-bottom:1.25em}
+ body[data-page-type="intro"] .reader-title,body[data-page-type="conclusion"] .reader-title{padding-bottom:16px;margin-bottom:22px}
+ body[data-page-type="intro"] .reader-text,body[data-page-type="conclusion"] .reader-text{font-size:1.07rem;line-height:1.78}
+ body[data-page-type="intro"] .reader-text p,body[data-page-type="conclusion"] .reader-text p{margin-bottom:1.15em}
+}
