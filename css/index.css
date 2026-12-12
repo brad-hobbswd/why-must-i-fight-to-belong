@@ -10,3 +10,7 @@
 .feature-card p{color:#d1c8bd;line-height:1.7}
 @media(max-width:760px){.feature-grid{grid-template-columns:1fr}.home-intro{padding:34px 22px 30px}.home-actions{gap:12px}.feature-grid{padding:10px 18px 48px}}
 @media(max-width:480px){.home-actions .button{width:min(100%,320px);display:block;text-align:center}.home-intro p{line-height:1.65}}
+
+/* Keep the complete banner artwork visible on desktop and mobile. */
+.hero-banner{width:100%;display:flex;justify-content:center;align-items:center;background:#0b1420}
+.hero-banner img{width:100%;height:auto;max-height:none;object-fit:contain;object-position:center;margin:0 auto}
