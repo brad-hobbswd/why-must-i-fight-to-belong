@@ -51,3 +51,16 @@ body[data-page-type="book"] .reader-text p {
 .author-flow::after{content:"";display:table;clear:both;}
 .author-books,.author-cta{clear:both;}
 @media(max-width:620px){.author-image{width:clamp(130px,42vw,190px);max-width:45%;margin:0 16px 16px 0;}}
+
+
+/* Center and constrain the About the Author page on desktop. */
+body[data-page-type="author"] .reader-content {
+  width: min(100%, 1040px);
+  max-width: 1040px;
+  margin-inline: auto;
+}
+@media (min-width: 1200px) {
+  body[data-page-type="author"] .reader-content {
+    padding-inline: 34px;
+  }
+}
