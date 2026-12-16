@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" role="img" aria-labelledby="title desc">
+<title id="title">Why Must I Fight to Belong?</title><desc id="desc">A literary memoir banner in deep navy, ivory and gold, with an open book, a softly lit cross and a flowing spectrum of color.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080f19"/><stop offset=".52" stop-color="#102033"/><stop offset="1" stop-color="#080f18"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#e9b878" stop-opacity=".72"/><stop offset="1" stop-color="#e9b878" stop-opacity="0"/></radialGradient>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#f4d58e"/><stop offset="1" stop-color="#bd8735"/></linearGradient>
+ <linearGradient id="rainbow"><stop stop-color="#e34d69"/><stop offset=".2" stop-color="#e98a39"/><stop offset=".4" stop-color="#e8c94e"/><stop offset=".6" stop-color="#39a7a1"/><stop offset=".8" stop-color="#536ac6"/><stop offset="1" stop-color="#9c5a9d"/></linearGradient>
+ <linearGradient id="page" x2="0" y2="1"><stop stop-color="#fff8e9"/><stop offset="1" stop-color="#c9b99d"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="38"/></filter>
+ <filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="1600" height="700" fill="url(#bg)"/>
+<ellipse cx="1390" cy="190" rx="300" ry="270" fill="url(#glow)" filter="url(#blur)"/>
+<path d="M0 0h360L170 700H0Z" fill="#050a10" opacity=".55"/>
+<path d="M0 610 Q240 540 430 630 T900 640" fill="none" stroke="url(#rainbow)" stroke-width="72" opacity=".72"/>
+<path d="M0 624 Q230 558 440 648 T910 650" fill="none" stroke="#f3c56c" stroke-width="3" opacity=".32"/>
+<rect x="1372" y="90" width="34" height="360" rx="5" fill="url(#gold)" opacity=".94"/>
+<rect x="1250" y="205" width="280" height="34" rx="5" fill="url(#gold)" opacity=".94"/>
+<path d="M1390 85V470M1240 222H1540" stroke="#fff0c9" stroke-width="3" opacity=".22"/>
+<path d="M0 650H1600V700H0Z" fill="#090d12"/>
+<path d="M0 653 Q500 625 850 660 T1600 650" fill="none" stroke="#b88648" stroke-width="3" opacity=".5"/>
+<!-- open book -->
+<ellipse cx="360" cy="600" rx="390" ry="55" fill="#000" opacity=".55" filter="url(#shadow)"/>
+<path d="M-30 510 Q135 455 315 510 Q390 540 430 566 Q470 540 545 510 Q710 455 865 510 L845 632 Q650 594 462 656 Q430 666 400 654 Q205 590 -10 635Z" fill="#3a2418" stroke="#9a6d3d" stroke-width="8"/>
+<path d="M-5 492 Q160 448 325 500 Q380 520 430 555 Q480 520 535 500 Q700 448 860 492 L840 605 Q650 575 460 632 Q430 641 400 630 Q210 574 5 610Z" fill="url(#page)" stroke="#d4c3a4" stroke-width="4"/>
+<path d="M430 556V636" stroke="#806448" stroke-width="7"/>
+<path d="M35 520Q190 480 365 538M35 545Q190 505 365 562M485 538Q655 480 825 520M485 562Q655 505 825 545" fill="none" stroke="#b7a58b" stroke-width="3" opacity=".6"/>
+<!-- folded spectrum cloth -->
+<path d="M0 470 Q130 420 260 475 T520 485 Q600 485 650 540 L570 600 Q470 550 380 570 Q200 590 0 555Z" fill="url(#rainbow)" opacity=".94"/>
+<path d="M0 475 Q150 430 270 480 T530 490" fill="none" stroke="#f4d5a2" stroke-width="5" opacity=".5"/>
+<!-- mug -->
+<path d="M70 300 Q75 265 115 265H265Q305 265 310 300L292 445Q285 475 250 480H130Q95 475 88 445Z" fill="#1c2024" stroke="#8b6745" stroke-width="8"/>
+<path d="M300 320Q385 300 370 385Q360 445 292 430" fill="none" stroke="#9b744e" stroke-width="18"/>
+<ellipse cx="190" cy="300" rx="110" ry="24" fill="#080c11" stroke="#9b744e" stroke-width="5"/>
+<path d="M125 280Q180 260 245 280" stroke="#d6b47c" stroke-width="3" opacity=".45"/>
+<!-- typography -->
+<text x="1010" y="185" text-anchor="middle" fill="#f7f0e6" font-family="Georgia,serif" font-size="92" letter-spacing="-2">Why Must I</text>
+<text x="820" y="325" text-anchor="middle" fill="url(#gold)" font-family="Georgia,serif" font-style="italic" font-size="148">Fight</text>
+<text x="1110" y="325" text-anchor="middle" fill="#f7f0e6" font-family="Georgia,serif" font-size="108">to Belong?</text>
+<path d="M510 350 Q820 385 1285 350" fill="none" stroke="url(#gold)" stroke-width="4"/>
+<text x="1000" y="430" text-anchor="middle" fill="#f4eadb" font-family="Georgia,serif" font-size="31" font-style="italic">A Memoir of Faith, Family, Conversations,</text>
+<text x="1000" y="474" text-anchor="middle" fill="#f4eadb" font-family="Georgia,serif" font-size="31" font-style="italic">and the Search for a Place to Belong</text>
+<path d="M800 525H1200" stroke="#c8a45d" stroke-width="2"/>
+<path d="M995 515l12 10-12 10-12-10Z" fill="none" stroke="#dfbd78" stroke-width="2"/>
+<text x="1000" y="585" text-anchor="middle" fill="#f7f0e6" font-family="Georgia,serif" font-size="31" letter-spacing="9">BRADLEY HOBBS</text>
+</svg>
