@@ -29,6 +29,7 @@ The website is designed to feel warm, thoughtful, and reflective, with a visual 
 | **About the Author** | Information about Bradley Hobbs and his writing. |
 | **Acknowledgements** | Acknowledgements included with the book. |
 | **Publication** | Publication and copyright information. |
+| **Legal pages** | Copyright Notice, Privacy Policy, Terms of Use, Disclaimer, and Permissions & Reproduction. |
 
 ## The Homepage
 
@@ -53,6 +54,7 @@ The manuscript is organized into:
 - Acknowledgements
 - Author information
 - Publication information
+- Legal and privacy information
 
 ## Design & Technology
 
