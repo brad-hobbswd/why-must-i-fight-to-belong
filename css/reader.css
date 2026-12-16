@@ -81,3 +81,16 @@ body[data-page-type="intro"] .reader-text p,body[data-page-type="conclusion"] .r
  body[data-page-type="intro"] .reader-text,body[data-page-type="conclusion"] .reader-text{font-size:1.07rem;line-height:1.78}
  body[data-page-type="intro"] .reader-text p,body[data-page-type="conclusion"] .reader-text p{margin-bottom:1.15em}
 }
+
+
+/* Keep the About the Book page comfortably centered on wide desktop screens. */
+body[data-page-type="book"] .reader-content {
+  width: min(100%, 1040px);
+  max-width: 1040px;
+  margin-inline: auto;
+}
+@media (min-width: 1200px) {
+  body[data-page-type="book"] .reader-content {
+    padding-inline: 34px;
+  }
+}
