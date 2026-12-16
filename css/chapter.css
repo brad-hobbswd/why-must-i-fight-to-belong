@@ -9,3 +9,16 @@
 .chapter-body{font-size:clamp(1.04rem,1.6vw,1.18rem);line-height:1.82}
 .chapter-body p{margin-bottom:1.25em}
 @media(max-width:600px){.chapter-heading{padding-bottom:17px;margin-bottom:24px}.chapter-heading .chapter-number{font-size:.74rem}.chapter-heading .part-label{font-size:.9rem;margin:.65em 0 .85em}.chapter-heading h1{font-size:clamp(2.05rem,9vw,2.65rem)}.chapter-body{font-size:1.07rem;line-height:1.78}.chapter-body p{margin-bottom:1.15em}.chapter-body p:first-child{font-size:clamp(1.38rem,6.4vw,1.75rem);line-height:1.24;margin-bottom:1.25em}}
+
+
+/* Keep every chapter in a centered, comfortable reading column on desktop. */
+body[data-page-type="chapter"] .chapter-content {
+  width: min(100%, 900px);
+  max-width: 900px;
+  margin-inline: auto;
+}
+@media (min-width: 1200px) {
+  body[data-page-type="chapter"] .chapter-content {
+    padding-inline: 34px;
+  }
+}
